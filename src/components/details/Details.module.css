@@ -1,0 +1,8 @@
+.descriptionArea {
+  width: 100%;
+  height: 33%;
+  border-top: solid 1px rgb(154, 142, 180);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

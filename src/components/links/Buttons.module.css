@@ -1,0 +1,18 @@
+.buttons {
+  width: 170px;
+  height: 35px;
+  background: linear-gradient(
+    90deg,
+    rgba(38, 28, 217, 1) 1%,
+    rgba(43, 43, 196, 1) 35%,
+    rgb(26, 147, 172) 100%
+  );
+  border: none;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  cursor: pointer;
+}
